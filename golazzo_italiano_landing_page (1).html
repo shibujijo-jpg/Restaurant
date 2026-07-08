@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Golazzo Italiano | An Exclusive Matchday Experience</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts: Elegant Serif and Clean Sans-Serif -->
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'vino-red': '#5b1414',
+                        'forest-green': '#1a361e',
+                        'champagne-gold': '#d4af37',
+                        'charcoal': '#121212',
+                    },
+                    fontFamily: {
+                        sans: ['Lato', 'sans-serif'],
+                        heading: ['Playfair Display', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .text-shadow-elegant {
+            text-shadow: 1px 2px 4px rgba(0,0,0,0.6);
+        }
+        .hover-lift {
+            transition: transform 0.4s cubic-bezier(0.165, 0.84, 0.44, 1), box-shadow 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+        }
+        .hover-lift:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+        }
+        .gold-gradient-text {
+            background: linear-gradient(to right, #bf953f, #fcf6ba, #b38728, #fbf5b7);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+    </style>
+</head>
+<body class="bg-[#f9f8f6] font-sans text-gray-800 antialiased selection:bg-champagne-gold selection:text-white">
+
+    <!-- Navbar -->
+    <nav class="fixed w-full z-50 transition-all duration-500 bg-white/90 backdrop-blur-md shadow-sm border-b border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-24">
+                <div class="flex-shrink-0 flex items-center gap-3 cursor-pointer">
+                    <i class="fa-solid fa-futbol text-2xl text-vino-red"></i>
+                    <span class="font-heading font-bold text-3xl tracking-wide text-forest-green">
+                        Golazzo <span class="font-light italic text-vino-red">Italiano</span>
+                    </span>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-10">
+                        <a href="#home" class="text-gray-600 hover:text-vino-red px-3 py-2 text-sm uppercase tracking-widest transition-colors">Accueil</a>
+                        <a href="#menu" class="text-gray-600 hover:text-vino-red px-3 py-2 text-sm uppercase tracking-widest transition-colors">The Menu</a>
+                        <a href="#experience" class="text-gray-600 hover:text-vino-red px-3 py-2 text-sm uppercase tracking-widest transition-colors">The Experience</a>
+                    </div>
+                </div>
+                <div class="hidden md:block">
+                    <a href="#reservations" class="bg-vino-red hover:bg-[#4a0f0f] text-white px-8 py-3 rounded-none text-sm uppercase tracking-widest transition-all duration-300">
+                        Reserve a Table
+                    </a>
+                </div>
+                <!-- Mobile menu button -->
+                <div class="md:hidden flex items-center">
+                    <button class="text-gray-900 hover:text-vino-red focus:outline-none">
+                        <i class="fa-solid fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative h-screen flex items-center justify-center">
+        <!-- Background Image with Refined Overlay -->
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80" alt="Elegant Restaurant Setting" class="w-full h-full object-cover object-center" />
+            <div class="absolute inset-0 bg-charcoal bg-opacity-60"></div>
+        </div>
+
+        <div class="relative z-10 text-center px-4 max-w-4xl mx-auto mt-20">
+            <div class="inline-block border border-champagne-gold text-champagne-gold px-6 py-2 text-xs uppercase tracking-[0.3em] mb-8 bg-black/30 backdrop-blur-sm">
+                A Premier Matchday Event
+            </div>
+            <h1 class="font-heading text-5xl md:text-6xl lg:text-7xl font-bold text-white text-shadow-elegant leading-tight mb-6">
+                The Pinnacle of <br/>
+                <span class="gold-gradient-text italic font-light">Culinary & Sporting</span> Excellence
+            </h1>
+            <p class="mt-6 text-lg md:text-xl text-gray-200 font-light mb-12 max-w-2xl mx-auto tracking-wide leading-relaxed">
+                Immerse yourself in the world's most anticipated tournament. Experience every thrilling moment amidst an atmosphere of uncompromising elegance and authentic Italian gastronomy.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-6 justify-center">
+                <a href="#menu" class="bg-champagne-gold hover:bg-[#b38728] text-white px-10 py-4 text-sm uppercase tracking-widest transition-all duration-300">
+                    Discover the Menu
+                </a>
+                <a href="#reservations" class="bg-transparent border border-white text-white hover:bg-white hover:text-charcoal px-10 py-4 text-sm uppercase tracking-widest transition-all duration-300">
+                    Make a Reservation
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Curated Menu Section -->
+    <section id="menu" class="py-24 bg-[#f9f8f6]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-20">
+                <span class="text-champagne-gold text-sm uppercase tracking-[0.2em] font-bold block mb-4">Gastronomy</span>
+                <h2 class="font-heading text-4xl md:text-5xl text-charcoal mb-6">Curated Matchday Selections</h2>
+                <div class="w-24 h-1 bg-champagne-gold mx-auto mb-6"></div>
+                <p class="text-gray-500 max-w-2xl mx-auto font-light leading-relaxed">
+                    Our executive chef has meticulously crafted a seasonal menu to complement the passion of the game. Enjoy artisanal ingredients prepared with time-honored Italian techniques.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12">
+                <!-- Dish 1 -->
+                <div class="bg-white hover-lift group cursor-pointer border border-gray-100">
+                    <div class="relative h-72 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Pizza al Tartufo" class="w-full h-full object-cover transform group-hover:scale-105 transition duration-700 ease-out">
+                    </div>
+                    <div class="p-8 text-center">
+                        <h4 class="font-heading text-2xl text-charcoal mb-2">Pizza al Tartufo e Funghi</h4>
+                        <p class="text-champagne-gold font-bold mb-4">$32</p>
+                        <p class="text-gray-500 text-sm font-light leading-relaxed mb-6">
+                            Wild mushrooms, decadent black truffle paste, and fior di latte mozzarella on our signature 72-hour fermented artisanal crust.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Dish 2 -->
+                <div class="bg-white hover-lift group cursor-pointer border border-gray-100">
+                    <div class="relative h-72 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Penne all'Arrabbiata" class="w-full h-full object-cover transform group-hover:scale-105 transition duration-700 ease-out">
+                    </div>
+                    <div class="p-8 text-center">
+                        <h4 class="font-heading text-2xl text-charcoal mb-2">Penne all'Arrabbiata</h4>
+                        <p class="text-champagne-gold font-bold mb-4">$28</p>
+                        <p class="text-gray-500 text-sm font-light leading-relaxed mb-6">
+                            Hand-extruded penne enveloped in a rich, delicately spiced San Marzano tomato sauce, finished with fresh basil and aged Pecorino Romano.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Dish 3 -->
+                <div class="bg-white hover-lift group cursor-pointer border border-gray-100">
+                    <div class="relative h-72 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="The Golden Cup Cocktail" class="w-full h-full object-cover transform group-hover:scale-105 transition duration-700 ease-out">
+                    </div>
+                    <div class="p-8 text-center">
+                        <h4 class="font-heading text-2xl text-charcoal mb-2">The Golden Cup</h4>
+                        <p class="text-champagne-gold font-bold mb-4">$18</p>
+                        <p class="text-gray-500 text-sm font-light leading-relaxed mb-6">
+                            A bespoke cocktail celebrating the spirit of victory. Premium Italian gin, infused with saffron, blood orange, and finished with a prosecco float.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="py-0">
+        <div class="flex flex-col lg:flex-row w-full min-h-[600px]">
+            <!-- Content Side -->
+            <div class="lg:w-1/2 p-12 md:p-24 flex flex-col justify-center bg-forest-green text-white relative">
+                <span class="text-champagne-gold text-sm uppercase tracking-[0.2em] font-bold block mb-4">The Atmosphere</span>
+                <h2 class="font-heading text-4xl md:text-5xl mb-8 leading-tight">An Unparalleled <br/><span class="italic font-light text-champagne-gold">Viewing Experience</span></h2>
+                <p class="text-lg font-light mb-10 text-gray-300 leading-relaxed">
+                    Elevate your matchday routine. At Golazzo Italiano, we have transformed our dining spaces into sophisticated viewing lounges. Enjoy the excitement of the tournament on state-of-the-art, discreetly integrated cinematic displays without compromising the intimacy of fine dining.
+                </p>
+                
+                <ul class="space-y-6 mb-12 text-gray-200 font-light">
+                    <li class="flex items-start">
+                        <i class="fa-solid fa-gem text-champagne-gold mt-1 mr-4"></i> 
+                        <span>High-definition cinematic projection in private and semi-private dining areas.</span>
+                    </li>
+                    <li class="flex items-start">
+                        <i class="fa-solid fa-gem text-champagne-gold mt-1 mr-4"></i> 
+                        <span>Acoustically treated spaces for clear, immersive commentary that allows for conversation.</span>
+                    </li>
+                    <li class="flex items-start">
+                        <i class="fa-solid fa-gem text-champagne-gold mt-1 mr-4"></i> 
+                        <span>Dedicated sommelier service available throughout the match duration.</span>
+                    </li>
+                </ul>
+                
+                <div>
+                    <a href="#reservations" class="inline-block border border-champagne-gold text-champagne-gold hover:bg-champagne-gold hover:text-white px-8 py-4 text-sm uppercase tracking-widest transition-all duration-300">
+                        Inquire About Private Dining
+                    </a>
+                </div>
+            </div>
+
+            <!-- Image Side -->
+            <div class="lg:w-1/2 relative min-h-[400px] lg:min-h-full">
+                <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Elegant Dining Experience" class="absolute inset-0 w-full h-full object-cover">
+            </div>
+        </div>
+    </section>
+
+    <!-- Reservation Section -->
+    <section id="reservations" class="py-24 bg-white relative">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="font-heading text-4xl md:text-5xl text-charcoal mb-6">Reserve Your Table</h2>
+            <div class="w-16 h-[2px] bg-vino-red mx-auto mb-8"></div>
+            <p class="text-gray-500 mb-12 font-light">
+                Due to the exclusivity of our matchday events, advance reservations are highly recommended. Please provide your details below, and our concierge will contact you to confirm your arrangement.
+            </p>
+            
+            <form class="text-left">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-8">
+                    <div>
+                        <label class="block text-xs text-gray-500 mb-2 uppercase tracking-widest">Guest Name</label>
+                        <input type="text" class="w-full bg-transparent border-b border-gray-300 py-2 px-1 focus:outline-none focus:border-vino-red transition-colors text-charcoal" placeholder="First and Last Name">
+                    </div>
+                    <div>
+                        <label class="block text-xs text-gray-500 mb-2 uppercase tracking-widest">Contact Number</label>
+                        <input type="tel" class="w-full bg-transparent border-b border-gray-300 py-2 px-1 focus:outline-none focus:border-vino-red transition-colors text-charcoal" placeholder="Phone Number">
+                    </div>
+                    <div>
+                        <label class="block text-xs text-gray-500 mb-2 uppercase tracking-widest">Date of Match</label>
+                        <input type="date" class="w-full bg-transparent border-b border-gray-300 py-2 px-1 focus:outline-none focus:border-vino-red transition-colors text-charcoal text-sm">
+                    </div>
+                    <div>
+                        <label class="block text-xs text-gray-500 mb-2 uppercase tracking-widest">Party Size</label>
+                        <select class="w-full bg-transparent border-b border-gray-300 py-2 px-1 focus:outline-none focus:border-vino-red transition-colors text-charcoal text-sm appearance-none">
+                            <option>2 Guests</option>
+                            <option>3 - 4 Guests</option>
+                            <option>5 - 6 Guests</option>
+                            <option>Private Dining (7+ Guests)</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="mb-10">
+                    <label class="block text-xs text-gray-500 mb-2 uppercase tracking-widest">Special Requests / Preferred Match</label>
+                    <textarea class="w-full bg-transparent border-b border-gray-300 py-2 px-1 focus:outline-none focus:border-vino-red transition-colors text-charcoal resize-none" rows="2" placeholder="Let us know if you are celebrating a special occasion..."></textarea>
+                </div>
+                
+                <div class="text-center">
+                    <button type="button" class="bg-charcoal hover:bg-black text-white px-12 py-4 text-sm uppercase tracking-widest transition-all duration-300">
+                        Submit Request
+                    </button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-charcoal text-gray-400 py-16 border-t border-[#2a2a2a]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-3 gap-12">
+            <div>
+                <div class="flex items-center gap-3 mb-6">
+                    <i class="fa-solid fa-futbol text-xl text-champagne-gold"></i>
+                    <span class="font-heading font-bold text-2xl tracking-wide text-white">
+                        Golazzo <span class="font-light italic text-champagne-gold">Italiano</span>
+                    </span>
+                </div>
+                <p class="text-sm font-light mb-8 leading-relaxed max-w-sm">
+                    A symphony of culinary excellence and sporting passion. Redefining the way you experience the beautiful game.
+                </p>
+                <div class="flex space-x-6">
+                    <a href="#" class="text-gray-400 hover:text-champagne-gold transition-colors"><i class="fa-brands fa-instagram text-xl"></i></a>
+                    <a href="#" class="text-gray-400 hover:text-champagne-gold transition-colors"><i class="fa-brands fa-facebook-f text-xl"></i></a>
+                    <a href="#" class="text-gray-400 hover:text-champagne-gold transition-colors"><i class="fa-brands fa-twitter text-xl"></i></a>
+                </div>
+            </div>
+            
+            <div>
+                <h4 class="font-heading text-lg text-white mb-6 tracking-wide">Hours of Service</h4>
+                <ul class="space-y-3 text-sm font-light">
+                    <li class="flex justify-between border-b border-[#2a2a2a] pb-2"><span>Monday - Thursday</span> <span>17:00 - 23:00</span></li>
+                    <li class="flex justify-between border-b border-[#2a2a2a] pb-2"><span>Friday - Saturday</span> <span>16:00 - 00:00</span></li>
+                    <li class="flex justify-between pb-2"><span>Sunday</span> <span>12:00 - 22:00</span></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 class="font-heading text-lg text-white mb-6 tracking-wide">Location & Contact</h4>
+                <ul class="space-y-4 text-sm font-light">
+                    <li class="flex items-start">
+                        <span class="w-6 text-champagne-gold"><i class="fa-solid fa-location-dot mt-1"></i></span>
+                        <span>10 Diego Maradona Avenue,<br/>The Culinary District, FD 10100</span>
+                    </li>
+                    <li class="flex items-center">
+                        <span class="w-6 text-champagne-gold"><i class="fa-solid fa-phone"></i></span>
+                        <span>+1 (555) 906-4688</span>
+                    </li>
+                    <li class="flex items-center">
+                        <span class="w-6 text-champagne-gold"><i class="fa-solid fa-envelope"></i></span>
+                        <span>concierge@golazzoitaliano.com</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-16 pt-8 border-t border-[#2a2a2a] text-center text-xs font-light tracking-widest uppercase">
+            &copy; 2026 Golazzo Italiano. All rights reserved.
+        </div>
+    </footer>
+
+</body>
+</html>
